@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Research Skills, please cite this release. 使用本项目时，欢迎注明所引用的版本。"
+type: software
+title: "Research Skills"
+authors:
+  - family-names: "Wang"
+    given-names: "Jiale"
+    website: "https://github.com/Jialeeeeee"
+repository-code: "https://github.com/Jialeeeeee/research-skills"
+url: "https://github.com/Jialeeeeee/research-skills/releases/tag/v0.1.0"
+version: "0.1.0"
+date-released: "2026-12-18"
+keywords:
+  - private markets
+  - industry research
+  - evidence review
+  - agent skills

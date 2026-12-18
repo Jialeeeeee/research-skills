@@ -1,0 +1,19 @@
+# Keep private material and local settings out of version control
+/data/
+/backups/
+/private/
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+*.pem
+*.key
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.obsidian/
+.vscode/
+.idea/
